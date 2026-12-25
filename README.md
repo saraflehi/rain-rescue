@@ -8,6 +8,8 @@ In most tower defense games you destroy what comes at you. You can't destroy rai
 
 ## Play
 
+**[Play it in your browser](https://saraflehi.github.io/rain-rescue/)**, or run it yourself:
+
 ```
 npm install
 npm run dev
