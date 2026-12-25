@@ -17,7 +17,9 @@ export function makeCloudTextures(scene: Phaser.Scene): void {
     const tex = scene.textures.createCanvas(key, 440, 300)!;
     const c = tex.getContext();
     c.translate(220, 156);
-    c.scale(2, 2);
+    // The Mother Cloud is drawn a little smaller to leave room for her crown.
+    const size = kind === 'mother' ? 1.68 : 2;
+    c.scale(size, size);
     const shape = new Path2D();
     for (const [x, y, r] of look.puffs) {
       shape.moveTo(x + r, y);
