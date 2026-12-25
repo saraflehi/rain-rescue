@@ -2,7 +2,9 @@
 
 **A tower defense where the enemy never dies. It just flows somewhere else.**
 
-![A thunderstorm floods the lower terraces of Market Steps](docs/storm.png)
+[![Thirty seconds of play: an umbrella saves the bakery and floods the school](docs/trailer.webp)](https://github.com/saraflehi/rain-rescue/raw/main/docs/trailer.mp4)
+
+[Watch the trailer with sound](https://github.com/saraflehi/rain-rescue/raw/main/docs/trailer.mp4)
 
 In most tower defense games you destroy what comes at you. You can't destroy rain. An umbrella over the bakery keeps the bakery dry, and drops all of that water in the street, where it runs downhill into the school. Every defence solves one problem and creates the next one.
 
@@ -77,6 +79,8 @@ The storm is drawn from exactly the percentages on screen. Radar is subtler: it 
 | Umbrellas and barrels | 100% | 100% | 100% |
 
 The middle row is the one that matters. Umbrellas alone lose most games, because the water still has to go somewhere. If that bot ever started winning easily, the game would have lost its point.
+
+![A thunderstorm floods the lower terraces of Market Steps](docs/storm.png)
 
 ## Accessibility
 
